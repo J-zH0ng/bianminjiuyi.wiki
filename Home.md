@@ -1,7 +1,7 @@
 # 原型草图
 ![便民就医微信小程序v2 0-在线问诊流程-草图](https://user-images.githubusercontent.com/69312774/218263574-3fae3652-5ec7-47a3-aebb-a124a6f60e3d.png)
 
-# 流程图：
+# 流程图
 
 ## 挂号
 ![便民就医微信小程序v3 0-挂号流程](https://user-images.githubusercontent.com/69312774/218263699-0e5165be-5fb5-4522-883a-ef04dd355a4a.png)
